@@ -59,4 +59,4 @@ Everything is in one file, with no external libraries.
 
 ## License
 
-MIT. Add a `LICENSE` file if you publish this.
+MIT.
